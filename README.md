@@ -81,7 +81,7 @@ Building modern applications, solving real-world problems, and turning ideas int
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hirkogemechu-birdida&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hirkogemechu-birdida&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph"/>
 
 <p>
 <a href="https://github.com/hirkogemechu-birdida?tab=overview">
@@ -97,7 +97,7 @@ Building modern applications, solving real-world problems, and turning ideas int
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=hirkogemechu-birdida&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%" alt="GitHub trophies and achievements"/>
+<img src="https://gitshine.com/trophy?username=hirkogemechu-birdida&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%" alt="GitHub trophies and achievements"/>
 
 <p>
 <a href="https://github.com/hirkogemechu-birdida?tab=achievements">
@@ -182,3 +182,4 @@ Explore my projects, experiments and software development work.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09111f,50:123b59,100:087e8b&height=110&section=footer" width="100%" alt="Profile footer"/>
 
 </div>
+
