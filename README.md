@@ -1,86 +1,124 @@
 ﻿<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hirkogemechu%20Birdida&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" alt="Header"/>
+
 # Hi 👋, I'm Hirkogemechu Birdida
 
 ### Full-Stack Developer | Software Engineer | Technology Enthusiast
 
-Building modern, scalable and impactful software solutions.
+Building modern applications, solving real-world problems, and turning ideas into software.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/hirkogemechu-birdida)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:hirkogemechu474@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/hirkogemechu-birdida)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:hirkogemechu474@gmail.com)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 💻 Full-Stack Developer passionate about building real-world applications.
-- 🌱 Continuously learning modern technologies and software architecture.
-- 🔭 Working on business management systems, APIs and web applications.
-- ⚙️ Interested in ERP, automation, integrations and database systems.
-- 🎯 Focused on writing clean, maintainable and scalable code.
-- 🤝 Open to collaboration and exciting software development projects.
+- 💻 Full-Stack Developer passionate about building useful software.
+- 🚀 Developing modern web applications and business management systems.
+- 🧠 Interested in software architecture, APIs, automation and databases.
+- ⚙️ Focused on clean code, performance and scalable solutions.
+- 🌱 Continuously learning and improving my engineering skills.
+- 🤝 Open to collaboration and open-source projects.
 
-## 🛠️ Technologies & Tools
+## 🛠️ Technology Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,python,postgres,mongodb,redis,git,github,docker,vscode" />
+### Frontend
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="Frontend"/>
 </p>
+
+### Backend
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,python" alt="Backend"/>
+</p>
+
+### Database, DevOps & Tools
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,git,github,vscode" alt="Tools"/>
+</p>
+
+---
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=hirkogemechu-birdida&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=hirkogemechu-birdida&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hirkogemechu-birdida&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-
-</div>
-
-## 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=hirkogemechu-birdida&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hirkogemechu-birdida&theme=tokyonight" width="100%" alt="Contribution Activity" />
-
-</div>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=hirkogemechu-birdida&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="100%" alt="GitHub Trophies" />
-
-</div>
-
-## 👀 Profile Visitors
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=hirkogemechu-birdida&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hirkogemechu-birdida&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
 </div>
 
 ---
 
-## 📬 Connect With Me
-
-- GitHub: [@hirkogemechu-birdida](https://github.com/hirkogemechu-birdida)
-- Email: [hirkogemechu474@gmail.com](mailto:hirkogemechu474@gmail.com)
+## 🔥 Contribution Streak
 
 <div align="center">
 
-### "Great software is built with passion, consistency and continuous learning."
+<img src="https://streak-stats.demolab.com?user=hirkogemechu-birdida&theme=tokyonight&hide_border=true" width="90%" alt="Contribution Streak"/>
 
-⭐ Thanks for visiting my profile!
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hirkogemechu-birdida&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity"/>
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=hirkogemechu-birdida&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%" alt="GitHub Trophies"/>
+
+</div>
+
+---
+
+## 💼 My Projects
+
+Explore my repositories, experiments and development projects.
+
+<div align="center">
+
+[![Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/hirkogemechu-birdida?tab=repositories)
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-hirkogemechu--birdida-181717?style=for-the-badge&logo=github)](https://github.com/hirkogemechu-birdida)
+
+[![Email](https://img.shields.io/badge/Email-hirkogemechu474%40gmail.com-EA4335?style=for-the-badge&logo=gmail)](mailto:hirkogemechu474@gmail.com)
+
+</div>
+
+---
+
+## 👀 Profile Visitors
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=hirkogemechu-birdida&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
+
+### 💡 Code. Create. Innovate. Repeat.
+
+Thanks for visiting my GitHub profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" alt="Footer"/>
 
 </div>
