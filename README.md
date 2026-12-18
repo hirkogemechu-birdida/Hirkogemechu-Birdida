@@ -1,49 +1,86 @@
-﻿<h1 align="center">Hi 👋, I'm Hirkogemechu Birdida</h1>
+﻿<div align="center">
 
-<h3 align="center">Full-Stack Developer | Software Engineer | Technology Enthusiast</h3>
+# Hi 👋, I'm Hirkogemechu Birdida
 
-<p align="center">
-  Building practical software solutions and modern web applications.
-</p>
+### Full-Stack Developer | Software Engineer | Technology Enthusiast
+
+Building modern, scalable and impactful software solutions.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/hirkogemechu-birdida)
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:hirkogemechu474@gmail.com)
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-- 💻 Full-Stack Developer
-- 🚀 Interested in building scalable web applications.
-- 🏢 Working on enterprise management systems and business automation.
-- 🌱 Continuously learning new technologies.
-- 🎯 Focused on solving real-world problems through technology.
+- 💻 Full-Stack Developer passionate about building real-world applications.
+- 🌱 Continuously learning modern technologies and software architecture.
+- 🔭 Working on business management systems, APIs and web applications.
+- ⚙️ Interested in ERP, automation, integrations and database systems.
+- 🎯 Focused on writing clean, maintainable and scalable code.
+- 🤝 Open to collaboration and exciting software development projects.
 
 ## 🛠️ Technologies & Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,postgres,redis,git,github,docker" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,python,postgres,mongodb,redis,git,github,docker,vscode" />
 </p>
-
-## 📌 What I'm Working On
-
-- Enterprise business management systems
-- Sales and after-sales management
-- HR management systems
-- API development and integrations
-- Business process automation
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=hirkogemechu-birdida&show_icons=true&theme=tokyonight" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hirkogemechu-birdida&layout=compact&theme=tokyonight" height="165"/>
-</p>
+<div align="center">
 
-## 📫 Connect With Me
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=hirkogemechu-birdida&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
 
-- GitHub: https://github.com/hirkogemechu-birdida
-- Email: hirkogemechu474@gmail.com
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hirkogemechu-birdida&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+
+</div>
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=hirkogemechu-birdida&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hirkogemechu-birdida&theme=tokyonight" width="100%" alt="Contribution Activity" />
+
+</div>
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=hirkogemechu-birdida&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="100%" alt="GitHub Trophies" />
+
+</div>
+
+## 👀 Profile Visitors
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=hirkogemechu-birdida&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+
+</div>
 
 ---
 
-<p align="center">
-  ⭐ Thanks for visiting my GitHub profile!
-</p>
+## 📬 Connect With Me
+
+- GitHub: [@hirkogemechu-birdida](https://github.com/hirkogemechu-birdida)
+- Email: [hirkogemechu474@gmail.com](mailto:hirkogemechu474@gmail.com)
+
+<div align="center">
+
+### "Great software is built with passion, consistency and continuous learning."
+
+⭐ Thanks for visiting my profile!
+
+</div>
