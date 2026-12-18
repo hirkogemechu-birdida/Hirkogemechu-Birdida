@@ -1,4 +1,4 @@
-# Hi, I'm Hirkogemechu Birdida 👋
+# Hi, I'm Hirko Gemechu Birdida 
 
 ### Full-Stack Developer | Software Engineer | Technology Enthusiast
 
