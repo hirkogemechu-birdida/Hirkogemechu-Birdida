@@ -6,7 +6,7 @@
 
 I build responsive web applications, business-management systems, dashboards, REST APIs, and workflow solutions.
 
-[Portfolio](https://portfolio-hirko-gemechu.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/hirko-gemechu80/) · [Email](mailto:hirkogemechu474@gmail.com)
+[Portfolio](https://portfolio-hirko-gemechu.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/hirko-gemechu80/) · [GitHub](https://github.com/hirkogemechu-birdida)
 
 </div>
 
@@ -22,6 +22,17 @@ I’m a Software Engineering graduate and Full-Stack Software Developer focused 
 - **Backend:** Node.js, Express.js, PHP, REST APIs
 - **Databases:** MySQL, MongoDB, Prisma
 - **Tools and deployment:** Git, GitHub, Vercel
+
+## GitHub Statistics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=hirkogemechu-birdida&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hirkogemechu-birdida&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+
+<img width="90%" src="https://streak-stats.demolab.com?user=hirkogemechu-birdida&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
 
 ## Selected Work
 
@@ -40,8 +51,15 @@ I’m a Software Engineering graduate and Full-Stack Software Developer focused 
 - Responsive corporate and automotive websites
 - Workflow automation and chatbot applications
 
-## Connect
+## Social & Professional Links
 
 - Portfolio: [portfolio-hirko-gemechu.vercel.app](https://portfolio-hirko-gemechu.vercel.app/)
-- LinkedIn: [hirko-gemechu80](https://www.linkedin.com/in/hirko-gemechu80/)
+- LinkedIn: [linkedin.com/in/hirko-gemechu80](https://www.linkedin.com/in/hirko-gemechu80/)
 - Email: [hirkogemechu474@gmail.com](mailto:hirkogemechu474@gmail.com)
+- Facebook: [Hirko Gemechu](https://web.facebook.com/HirkoGemechubirdidaTorban/)
+- X: [@Hirkogemechu106](https://x.com/Hirkogemechu106)
+- Instagram: [@kiyyaagemechu1](https://www.instagram.com/kiyyaagemechu1)
+
+---
+
+<div align="center">Code. Create. Innovate. Repeat.</div>
